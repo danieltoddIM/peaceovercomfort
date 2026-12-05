@@ -1,39 +1,7 @@
 {
-  "redirects": [
-    {
-      "source": "/qr",
-      "destination": "/welcome",
-      "permanent": false
-    },
-    {
-      "source": "/covers",
-      "destination": "/#book",
-      "permanent": false
-    },
-    {
-      "source": "/covers/:path*",
-      "destination": "/#book",
-      "permanent": false
-    },
-    {
-      "source": "/design-review.html",
-      "destination": "/#book",
-      "permanent": false
-    },
-    {
-      "source": "/api/round-two-votes",
-      "destination": "/#book",
-      "permanent": false
-    },
-    {
-      "source": "/design-review",
-      "destination": "/#book",
-      "permanent": false
-    },
-    {
-      "source": "/api/votes",
-      "destination": "/#book",
-      "permanent": false
-    }
-  ]
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "installCommand": "npm ci",
+  "buildCommand": "npm run build",
+  "outputDirectory": ".next"
 }
