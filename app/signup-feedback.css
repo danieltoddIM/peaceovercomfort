@@ -1,0 +1,41 @@
+.poc-signup-feedback {
+  margin-top: 1rem;
+  padding: 1rem 1.125rem;
+  border: 1px solid rgba(227, 169, 79, 0.5);
+  border-radius: 0.5rem;
+  background: #fdf6ea;
+  color: #3d2515;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.poc-signup-feedback[hidden],
+.poc-signup-feedback a[hidden] {
+  display: none;
+}
+
+.poc-signup-feedback p {
+  margin: 0;
+}
+
+.poc-signup-feedback a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  color: #563b24;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.poc-signup-feedback :focus-visible {
+  outline: 2px solid #99652b;
+  outline-offset: 4px;
+}
+
+form[data-funnel-form] button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+form[data-funnel-form] input[aria-invalid="true"] {
+  border-color: #a43323 !important;
+}
