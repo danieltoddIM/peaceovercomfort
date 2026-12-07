@@ -4,7 +4,7 @@ const nextConfig = {
   async redirects() {
     return [
       // Preserve printed QR links and reader bookmarks from Daniel's existing site.
-      { source: "/qr", destination: "/bookthankyou", permanent: false },
+      { source: "/qr", destination: "/bookresources", permanent: false },
       { source: "/welcome", destination: "/bookthankyou", permanent: false },
       { source: "/welcome/index.html", destination: "/bookthankyou", permanent: false },
       { source: "/extras", destination: "/bookresources", permanent: false },
