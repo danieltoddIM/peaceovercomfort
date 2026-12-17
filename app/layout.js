@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/next';
 import "./enhancements.css";
 import "./reader-extras.css";
 import "./signup-feedback.css";
@@ -42,7 +43,10 @@ export default function RootLayout({ children }) {
           href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
         />
       </head>
-      <body style={{ margin: 0 }}>{children}</body>
+      <body style={{ margin: 0 }}>
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }
